@@ -1,0 +1,9 @@
+.env*
+*.sqlite*
+*.db*
+*.log
+*.jsonl
+node_modules/
+coverage/
+local/
+.DS_Store
